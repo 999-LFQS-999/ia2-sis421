@@ -1,0 +1,20 @@
+# Entornos y cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Pesos de modelos y datasets pesados
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.onnx
+*.zip
+*.tar.gz
+*.csv
+datasets/
+data/
+.DS_Store
+Thumbs.db

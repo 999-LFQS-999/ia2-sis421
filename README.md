@@ -4,7 +4,7 @@
 
 # 🤖 Inteligencia Artificial II (SIS-421) — Laboratorios, Tareas y Exámenes
 
-[![PyTorch](https://img.shields.io/badge/Framework-PyTorch-EE4C2C?logo=pytorch&logoColor=white&style=for-the-badge)](https://pytorch.org/) [![CNN](https://img.shields.io/badge/Visión-CNN%20%2B%20Inception--v3%20%2B%20MHA-3B82F6?style=for-the-badge)](#contenido-del-repositorio) [![Sequences](https://img.shields.io/badge/Secuencias-RNN%20%7C%20LSTM%20%7C%20GRU%20(SWaT)-10B981?style=for-the-badge)](#contenido-del-repositorio) [![Generative](https://img.shields.io/badge/Generativo-Conditional%20GAN-8B5CF6?style=for-the-badge)](#contenido-del-repositorio)
+[![PyTorch](https://img.shields.io/badge/Framework-PyTorch-EE4C2C?logo=pytorch&logoColor=white&style=for-the-badge)](https://pytorch.org/) [![CNN](https://img.shields.io/badge/Visi%C3%B3n-CNN%20%2B%20Inception--v3%20%2B%20MHA-3B82F6?style=for-the-badge)](#contenido-del-repositorio) [![Sequences](https://img.shields.io/badge/Secuencias-RNN%20%7C%20LSTM%20%7C%20GRU%20%28SWaT%29-10B981?style=for-the-badge)](#contenido-del-repositorio) [![Generative](https://img.shields.io/badge/Generativo-Conditional%20GAN-8B5CF6?style=for-the-badge)](#contenido-del-repositorio)
 
 </div>
 

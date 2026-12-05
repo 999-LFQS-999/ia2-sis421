@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:9333EA,100:EC4899&height=200&section=header&text=Inteligencia%20Artificial%20II%20SIS-421&fontSize=38&fontColor=F8FAFC&desc=PyTorch%20Deep%20Learning%3A%20MLP%2C%20Inception-v3%2C%20Multi-Head%20Attention%2C%20LSTM%2FGRU%20%26%20cGANs&descSize=16&descColor=FCE7F3" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:9333EA,100:EC4899&height=200&section=header&text=Inteligencia%20Artificial%20II%20SIS-421&fontSize=38&fontColor=F8FAFC&desc=PyTorch%20Deep%20Learning%3A%20MLP%2C%20Inception-v3%2C%20Multi-Head%20Attention%2C%20LSTM%2FGRU%20%2B%20cGANs&descSize=16&descColor=FCE7F3" width="100%" />
 
 # 🤖 Inteligencia Artificial II (SIS-421) — Laboratorios, Tareas y Exámenes
 
@@ -25,21 +25,21 @@ Monorepo limpio con los cuadernillos reproducibles de **Deep Learning (PyTorch)*
 ## 🏛️ Mapa de Arquitecturas Deep Learning Cubiertas
 
 ```mermaid
-graph TD
+flowchart TD
     DL["Deep Learning PyTorch (SIS-421)"]
 
-    subgraph Vision ["VISIÓN POR COMPUTADORA"]
+    subgraph Vision["VISIÓN POR COMPUTADORA"]
         V1["Lab 01: MLP Puro (Caltech-101, 101 Clases)"]
         V2["Lab 02: CNN Propia vs Inception-v3 (30k Imgs)"]
         V3["Lab 05: Conv + Multi-Head Attention (30k Imgs)"]
     end
 
-    subgraph Temporal ["SERIES TEMPORALES Y CIBERSEGURIDAD"]
+    subgraph Temporal["SERIES TEMPORALES Y CIBERSEGURIDAD"]
         T1["Examen 3: Fundamentos RNN"]
         T2["Lab 03: RNN / LSTM / GRU en Ataques SWaT"]
     end
 
-    subgraph Gen ["MODELOS GENERATIVOS ADVERSARIALES"]
+    subgraph Gen["MODELOS GENERATIVOS ADVERSARIALES"]
         G1["Lab 04: cGAN Condicional (37 Clases Insectos)"]
         G2["Tarea 1 v4: cGAN Optimizada + Backbone Preentrenado"]
     end
